@@ -1,0 +1,21 @@
+[project]
+name = "disk-shared-audit"
+version = "1.0.0"
+description = "Yandex 360 audit tool for shared disk resources"
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [
+    {name = "abugrin"}
+]
+dependencies = [
+    "httpx>=0.28.1",
+    "openpyxl>=3.1.5",
+    "rich>=14.2.0",
+]
+
+[project.scripts]
+disk-shared-audit = "disk_shared_audit.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
